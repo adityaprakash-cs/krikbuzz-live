@@ -1,5 +1,9 @@
 # Krikbuzz Live
 
+**Live App:** https://krikbuzz-live-nqik.onrender.com  
+**Health Check:** https://krikbuzz-live-nqik.onrender.com/api/health  
+**WebSocket Feed:** `wss://krikbuzz-live-nqik.onrender.com/ws?matchId=demo&since=0`
+
 A real-time, mobile-first cricket match centre with grounded AI commentary, zero-hallucination **Ask the match**, over-by-over predictions, live leaderboard, moderated fan chat, offline PWA scorecard, and resilient WebSocket replay.
 
 Built for the **Krikbuzz Live · Full Stack Developer** challenge.
